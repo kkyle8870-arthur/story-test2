@@ -1,0 +1,19 @@
+body{background-color: rgb(217, 217, 217);}
+h1{text-align: center;}
+ #box {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+#box a {
+  display: inline-block;
+}
+
+#box button {
+  padding: 18px 36px;
+  font-size: 22px;
+  cursor: pointer;
+}
